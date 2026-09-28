@@ -66,15 +66,21 @@
     <main id="main-content">
         <div class="hero-container">
             <section class="hero-text">
-                <h1 class="title-one">Programa</h1>
-                <h1 class="title-two">Programando</h1>
-                <p>Bienvenido a tu portal de cursos web de desarrollo. Aqui encontrarás todo lo necesario para
-                    convertirte en un desarrollador web profesional.
+                <div class="hero-titles">
+                    <h1 class="title-one">Programa</h1>
+                    <h1 class="title-two">Programando</h1>
+                </div>
+                <p>Bienvenido a tu portal de cursos web de desarrollo.
                 </p>
+                <div class="hero-buttons">
+                    <a href="#grid-section" class="btn-hero btn-hero-primary" id="btn-info">Inscríbete</a>
+                    <a href="#opiniones-section" class="btn-hero btn-hero-secondary" id="btn-example">Más
+                        información</a>
+                </div>
             </section>
 
+            <!--
             <div class="cylinder-wrapper" id="cylinder-wrapper">
-                <!-- Cara frontal: Formulario -->
                 <div class="cylinder-face front-face">
                     <section class="form-card">
                         <h2>Solicita información</h2>
@@ -97,7 +103,6 @@
                     </section>
                 </div>
 
-                <!-- Cara trasera: Tras la rotación en cilindro -->
                 <div class="cylinder-face back-face">
                     <div class="success-card">
                         <img src="images/check-yellow.png" alt="Solicitud confirmada" class="success-icon">
@@ -107,6 +112,7 @@
                     </div>
                 </div>
             </div>
+            -->
         </div>
 
         <!-- Cursos disponibles -->
@@ -265,7 +271,8 @@
 
             <div class="carousel-container" id="opiniones-carousel">
                 <button class="carousel-nav-btn prev-btn" id="carousel-prev" aria-label="Opinión anterior">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
                         <polyline points="15 18 9 12 15 6"></polyline>
                     </svg>
                 </button>
@@ -278,7 +285,8 @@
                                 ★★★★★
                             </div>
                             <p class="opinion-quote">
-                                "El curso de Python superó todas mis expectativas. En menos de 4 meses pasé de no saber escribir un bucle a desarrollar APIs completas con FastAPI y microservicios."
+                                "El curso de Python superó todas mis expectativas. En menos de 4 meses pasé de no saber
+                                escribir un bucle a desarrollar APIs completas con FastAPI y microservicios."
                             </p>
                             <div class="opinion-author">
                                 <img src="images/student1.jpg" alt="Lucía Gómez" class="author-avatar">
@@ -295,7 +303,8 @@
                                 ★★★★★
                             </div>
                             <p class="opinion-quote">
-                                "El Máster en IA me permitió dar el salto profesional a Machine Learning Engineer en una empresa tecnológica internacional. Las tutorías personalizadas marcan la diferencia."
+                                "El Máster en IA me permitió dar el salto profesional a Machine Learning Engineer en una
+                                empresa tecnológica internacional. Las tutorías personalizadas marcan la diferencia."
                             </p>
                             <div class="opinion-author">
                                 <img src="images/student2.jpg" alt="Mateo Chen" class="author-avatar">
@@ -312,7 +321,8 @@
                                 ★★★★★
                             </div>
                             <p class="opinion-quote">
-                                "La metodología es 100% práctica. Aprendes trabajando con datasets masivos y clústeres reales en la nube. Superé mis entrevistas técnicas con total seguridad."
+                                "La metodología es 100% práctica. Aprendes trabajando con datasets masivos y clústeres
+                                reales en la nube. Superé mis entrevistas técnicas con total seguridad."
                             </p>
                             <div class="opinion-author">
                                 <img src="images/student3.jpg" alt="Valeria Silva" class="author-avatar">
@@ -329,7 +339,8 @@
                                 ★★★★★
                             </div>
                             <p class="opinion-quote">
-                                "Venía de otro sector sin relación técnica. La comunidad de compañeros y la cercanía de los docentes hicieron el aprendizaje ameno, motivador y transformador."
+                                "Venía de otro sector sin relación técnica. La comunidad de compañeros y la cercanía de
+                                los docentes hicieron el aprendizaje ameno, motivador y transformador."
                             </p>
                             <div class="opinion-author">
                                 <img src="images/student4.jpg" alt="Adrián Ramos" class="author-avatar">
@@ -343,7 +354,8 @@
                 </div>
 
                 <button class="carousel-nav-btn next-btn" id="carousel-next" aria-label="Opinión siguiente">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
                         <polyline points="9 18 15 12 9 6"></polyline>
                     </svg>
                 </button>
@@ -362,7 +374,7 @@
         <section class="faq-section" id="faq-section">
             <div class="faq-header">
                 <h2>Preguntas frecuentes</h2>
-                <p>Aquí encontrarás las respuestas a las preguntas más comunes sobre nuestros cursos.</p>
+                <p>Aquí encontrarás las respuestas a las preguntas más comunes sobre nosotros.</p>
             </div>
 
             <div class="faq-container" id="faq-accordion">
@@ -370,14 +382,18 @@
                     <button class="faq-question" aria-expanded="false">
                         <span>¿Necesito experiencia previa en programación para comenzar?</span>
                         <span class="faq-icon" aria-hidden="true">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="6 9 12 15 18 9"></polyline>
                             </svg>
                         </span>
                     </button>
                     <div class="faq-answer">
                         <div class="faq-answer-inner">
-                            <p>No es necesario. Cursos como <strong>Curso Python</strong> o <strong>Curso de IA</strong> inician desde los fundamentos esenciales paso a paso. Para los programas avanzados como los <strong>Másteres</strong>, recomendamos nociones básicas de lógica o programación, aunque incluimos un módulo introductorio de nivelación sin coste extra.</p>
+                            <p>No es necesario. Cursos como <strong>Curso Python</strong> o <strong>Curso de IA</strong>
+                                inician desde los fundamentos esenciales paso a paso. Para los programas avanzados como
+                                los <strong>Másteres</strong>, recomendamos nociones básicas de lógica o programación,
+                                aunque incluimos un módulo introductorio de nivelación sin coste extra.</p>
                         </div>
                     </div>
                 </div>
@@ -386,14 +402,18 @@
                     <button class="faq-question" aria-expanded="false">
                         <span>¿Las clases son en directo o puedo estudiar a mi propio ritmo?</span>
                         <span class="faq-icon" aria-hidden="true">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="6 9 12 15 18 9"></polyline>
                             </svg>
                         </span>
                     </button>
                     <div class="faq-answer">
                         <div class="faq-answer-inner">
-                            <p>Dispones de una metodología flexible: lecciones prácticas grabadas en alta resolución disponibles 24/7 para avanzar a tu propio compás, combinadas con sesiones en vivo semanales de resolución de dudas, workshops de código y tutorías individuales con los profesores.</p>
+                            <p>Dispones de una metodología flexible: lecciones prácticas grabadas en alta resolución
+                                disponibles 24/7 para avanzar a tu propio compás, combinadas con sesiones en vivo
+                                semanales de resolución de dudas, workshops de código y tutorías individuales con los
+                                profesores.</p>
                         </div>
                     </div>
                 </div>
@@ -402,14 +422,17 @@
                     <button class="faq-question" aria-expanded="false">
                         <span>¿Qué titulación o certificado obtengo al finalizar el curso?</span>
                         <span class="faq-icon" aria-hidden="true">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="6 9 12 15 18 9"></polyline>
                             </svg>
                         </span>
                     </button>
                     <div class="faq-answer">
                         <div class="faq-answer-inner">
-                            <p>Al superar las prácticas y el proyecto final tutorizado, recibirás un certificado digital profesional con código de verificación criptográfica e insignia digital para compartir en LinkedIn, currículum vitae y portafolios técnicos.</p>
+                            <p>Al superar las prácticas y el proyecto final tutorizado, recibirás un certificado digital
+                                profesional con código de verificación criptográfica e insignia digital para compartir
+                                en LinkedIn, currículum vitae y portafolios técnicos.</p>
                         </div>
                     </div>
                 </div>
@@ -418,14 +441,17 @@
                     <button class="faq-question" aria-expanded="false">
                         <span>¿Hay bolsa de empleo o asesoramiento profesional para inserción laboral?</span>
                         <span class="faq-icon" aria-hidden="true">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="6 9 12 15 18 9"></polyline>
                             </svg>
                         </span>
                     </button>
                     <div class="faq-answer">
                         <div class="faq-answer-inner">
-                            <p>Sí. Ofrecemos acceso a nuestra bolsa de talento con empresas colaboradoras del sector IT, revisión personalizada de CV y GitHub, y simulaciones de entrevistas técnicas (live coding y arquitectura de software).</p>
+                            <p>Sí. Ofrecemos acceso a nuestra bolsa de talento con empresas colaboradoras del sector IT,
+                                revisión personalizada de CV y GitHub, y simulaciones de entrevistas técnicas (live
+                                coding y arquitectura de software).</p>
                         </div>
                     </div>
                 </div>
@@ -434,14 +460,17 @@
                     <button class="faq-question" aria-expanded="false">
                         <span>¿Cuáles son los métodos de pago y facilidades de financiación?</span>
                         <span class="faq-icon" aria-hidden="true">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="6 9 12 15 18 9"></polyline>
                             </svg>
                         </span>
                     </button>
                     <div class="faq-answer">
                         <div class="faq-answer-inner">
-                            <p>Admitimos tarjetas de crédito/débito y transferencia bancaria. Además, ofrecemos planes de financiación en hasta 12 cuotas mensuales sin intereses, y descuentos especiales por pago único anticipado.</p>
+                            <p>Admitimos tarjetas de crédito/débito y transferencia bancaria. Además, ofrecemos planes
+                                de financiación en hasta 12 cuotas mensuales sin intereses, y descuentos especiales por
+                                pago único anticipado.</p>
                         </div>
                     </div>
                 </div>
