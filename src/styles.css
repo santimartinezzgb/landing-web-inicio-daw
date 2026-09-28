@@ -763,26 +763,6 @@ main {
     transition: transform 0.4s ease;
 }
 
-/* Efecto Hover: la foto ocupa la izquierda del recuadro solo en dispositivos con cursor real */
-@media (hover: hover) {
-    .teacher-card:not(.expanded):not(.closing):hover .teacher-avatar-wrapper {
-        margin: 0 1.5rem 0 0;
-        width: 145px;
-        min-width: 145px;
-        height: 100%;
-        align-self: stretch;
-        border-radius: 13px 0 0 13px;
-        border: none;
-        border-right: 2px solid #fff23e;
-        box-shadow: 5px 0 20px rgba(0, 0, 0, 0.35), 0 0 15px rgba(255, 242, 62, 0.2);
-        transform: none;
-    }
-
-    .teacher-card:not(.expanded):not(.closing):hover .teacher-avatar {
-        transform: scale(1.06);
-    }
-}
-
 .teacher-details {
     flex: 1;
     display: flex;
@@ -1042,10 +1022,10 @@ main {
     min-height: 290px;
     user-select: none;
     transition: transform 0.55s cubic-bezier(0.25, 1, 0.5, 1),
-                filter 0.55s ease,
-                opacity 0.55s ease,
-                border-color 0.4s ease,
-                box-shadow 0.4s ease;
+        filter 0.55s ease,
+        opacity 0.55s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
 }
 
 /* Tarjeta activa en el centro: nítida, brillante y destacada */
