@@ -301,7 +301,7 @@ main {
 /* Contenedor Hero Principal */
 .hero-container {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     width: 100%;
     max-width: 1050px;
@@ -423,14 +423,28 @@ main {
 
 .hero-text {
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    gap: 1rem;
+}
+
+.hero-titles {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .hero-text h1 {
-    font-size: clamp(3rem, 5.5vw, 4.4rem);
-    margin-bottom: 0.5rem;
-    line-height: 1.1;
+    font-size: clamp(3.5rem, 6.5vw, 5.5rem);
+    margin-bottom: 0.25rem;
+    line-height: 1.05;
     cursor: default;
     word-break: break-word;
+    letter-spacing: -0.5px;
 }
 
 .title-one {
@@ -439,14 +453,71 @@ main {
 
 .title-two {
     color: #fff23e;
-    text-shadow: 0 0 25px rgba(255, 242, 62, 0.25);
+    text-shadow: 0 0 35px rgba(255, 242, 62, 0.35);
 }
 
 .hero-text p {
-    font-size: clamp(1rem, 2vw, 1.15rem);
-    color: #ffffff;
-    line-height: 1.6;
+    font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+    color: #cbd5e1;
+    line-height: 1.7;
+    max-width: 740px;
     cursor: default;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1.25rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.btn-hero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.85rem 2rem;
+    border-radius: 8px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    letter-spacing: 0.3px;
+}
+
+.btn-hero-primary {
+    background-color: #fff23e;
+    color: #090a0f;
+    border: 1px solid #fff23e;
+    box-shadow: 0 0 20px rgba(255, 242, 62, 0.3);
+}
+
+.btn-hero-primary:hover {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: #090a0f;
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.45);
+}
+
+.btn-hero-secondary {
+    background-color: rgba(15, 20, 30, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-hero-secondary:hover {
+    border-color: #fff23e;
+    color: #fff23e;
+    background-color: rgba(25, 32, 48, 0.8);
+    transform: translateY(-2px);
+    box-shadow: 0 0 18px rgba(255, 242, 62, 0.2);
 }
 
 .form-card {
@@ -683,6 +754,7 @@ main {
     gap: 2.5rem;
     position: relative;
     z-index: 1;
+    margin-top: 4rem;
 }
 
 .teachers-header {
@@ -953,6 +1025,7 @@ main {
     gap: 2.5rem;
     position: relative;
     z-index: 1;
+    margin-top: 4rem;
 }
 
 .opiniones-header {
@@ -1210,6 +1283,7 @@ main {
     gap: 2.5rem;
     position: relative;
     z-index: 1;
+    margin-top: 4rem;
 }
 
 .faq-header {
