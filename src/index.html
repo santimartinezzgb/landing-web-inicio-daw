@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <script src="/node_modules/gsap/dist/gsap.min.js"></script>
+    <script src="/node_modules/gsap/dist/TextPlugin.min.js"></script>
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Grotesk:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Pantalla de carga (Loader) -->
+    <div id="loader-wrapper">
+        <div class="loader-content">
+            <h2 class="percent">0%</h2>
+            <div class="bar-container">
+                <div class="bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <a href="#" class="brand-logo" aria-label="Programa Programando">
+            <div class="logo-icon-wrap">
+                <svg class="logo-svg" width="38" height="38" viewBox="0 0 40 40" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <rect class="logo-box" x="1.5" y="1.5" width="37" height="37" rx="10" fill="#0d131f"
+                        stroke="#fff23e" stroke-width="1.5" />
+                    <path class="logo-p1" d="M11 9.5V30.5M11 9.5H18C21 9.5 23 11.5 23 14.5C23 17.5 21 19.5 18 19.5H11"
+                        stroke="#fff23e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                    <path class="logo-p2"
+                        d="M21 14.5V30.5M21 14.5H27C29.8 14.5 31.5 16.5 31.5 19.5C31.5 22.5 29.8 24.5 27 24.5H21"
+                        stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle class="logo-dot" cx="31.5" cy="30" r="1.5" fill="#fff23e" />
+                </svg>
+            </div>
+            <span class="logo-title">
+                <span class="logo-word-1">Programa</span>
+                <span class="logo-word-2">Programando</span>
+            </span>
+        </a>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <nav class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#grid-section">Cursos</a></li>
+                <li><a href="#teachers-section">Docentes</a></li>
+                <li><a href="#opiniones-section">Opiniones</a></li>
+                <li><a href="#faq-section">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main-content">
+        <div class="hero-container">
+            <section class="hero-text">
+                <h1 class="title-one">Programa</h1>
+                <h1 class="title-two">Programando</h1>
+                <p>Bienvenido a tu portal de cursos web de desarrollo. Aqui encontrarás todo lo necesario para
+                    convertirte en un desarrollador web profesional.
+                </p>
+            </section>
+
+            <div class="cylinder-wrapper" id="cylinder-wrapper">
+                <!-- Cara frontal: Formulario -->
+                <div class="cylinder-face front-face">
+                    <section class="form-card">
+                        <h2>Solicita información</h2>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="nombre">Nombre</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Correo electrónico</label>
+                                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="mensaje">Mensaje</label>
+                                <textarea id="mensaje" name="mensaje" rows="3" placeholder="Escribe tu mensaje..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" id="btn-submit">Enviar</button>
+                        </form>
+                    </section>
+                </div>
+
+                <!-- Cara trasera: Tras la rotación en cilindro -->
+                <div class="cylinder-face back-face">
+                    <div class="success-card">
+                        <img src="images/check-yellow.png" alt="Solicitud confirmada" class="success-icon">
+                        <h2>¡Solicitud recibida!</h2>
+                        <p>Nos pondremos en contacto contigo a la mayor brevedad.</p>
+                        <p>Gracias por contactar con nosotros</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cursos disponibles -->
+        <section class="grid-section" id="grid-section">
+            <div class="grid-header">
+                <h2>Cursos disponibles</h2>
+                <p>Aquí encontrarás la selección de cursos para formarte en diferentes áreas.</p>
+            </div>
+            <div class="grid-container">
+                <div class="grid-card">
+                    <div class="grid-card-inner">
+                        <div class="card-empty-icon">
+                            <span>+</span>
+                        </div>
+                        <h3>Curso Python</h3>
+                        <p>Aprende Python desde cero</p>
+                    </div>
+                </div>
+                <div class="grid-card">
+                    <div class="grid-card-inner">
+                        <div class="card-empty-icon">
+                            <span>+</span>
+                        </div>
+                        <h3>Curso de IA</h3>
+                        <p>Aprende IA desde cero</p>
+                    </div>
+                </div>
+                <div class="grid-card">
+                    <div class="grid-card-inner">
+                        <div class="card-empty-icon">
+                            <span>+</span>
+                        </div>
+                        <h3>Máster en IA</h3>
+                        <p>Masteriza la IA</p>
+                    </div>
+                </div>
+                <div class="grid-card">
+                    <div class="grid-card-inner">
+                        <div class="card-empty-icon">
+                            <span>+</span>
+                        </div>
+                        <h3>Máster en big data</h3>
+                        <p>Domina el Big Data</p>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Nuestros Profesores -->
+        <section class="teachers-section" id="teachers-section">
+            <div class="teachers-header">
+                <h2>Nuestros docentes</h2>
+                <p>Aprende de expertos con amplia trayectoria profesional en el sector tecnológico.</p>
+            </div>
+            <div class="teachers-container" id="teachers-container">
+                <div class="teacher-card profe-card">
+                    <button class="close-teacher-btn" aria-label="Cerrar">&times;</button>
+                    <div class="teacher-avatar-wrapper">
+                        <img src="images/teacher1.jpg" alt="Carlos Mendoza" class="teacher-avatar">
+                    </div>
+                    <div class="teacher-details">
+                        <h3>Carlos Mendoza</h3>
+                        <span class="teacher-role">Profesor de Backend & Python</span>
+                        <span class="teacher-experience">10+ años de experiencia</span>
+                        <div class="teacher-expanded-content">
+                            <p class="teacher-bio">Especialista en arquitecturas distribuidas, desarrollo de APIs de
+                                alto rendimiento con FastAPI y bases de datos relacionales y NoSQL. Ha liderado equipos
+                                de ingeniería en startups tecnológicas internacionales.</p>
+                            <div class="teacher-skills">
+                                <span>Python 3</span>
+                                <span>FastAPI</span>
+                                <span>PostgreSQL</span>
+                                <span>Docker</span>
+                                <span>Microservicios</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="teacher-card profe-card">
+                    <button class="close-teacher-btn" aria-label="Cerrar">&times;</button>
+                    <div class="teacher-avatar-wrapper">
+                        <img src="images/teacher2.jpg" alt="Dra. Elena Rostova" class="teacher-avatar">
+                    </div>
+                    <div class="teacher-details">
+                        <h3>Dra. Elena Rostova</h3>
+                        <span class="teacher-role">Investigadora Principal en IA</span>
+                        <span class="teacher-experience">PhD en Ciencia de Datos</span>
+                        <div class="teacher-expanded-content">
+                            <p class="teacher-bio">Doctora en Inteligencia Artificial y Machine Learning. Investigadora
+                                con publicaciones internacionales en visión por computador y redes neuronales aplicadas
+                                a la industria médica y robótica.</p>
+                            <div class="teacher-skills">
+                                <span>Machine Learning</span>
+                                <span>PyTorch</span>
+                                <span>Computer Vision</span>
+                                <span>Scikit-Learn</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="teacher-card profe-card">
+                    <button class="close-teacher-btn" aria-label="Cerrar">&times;</button>
+                    <div class="teacher-avatar-wrapper">
+                        <img src="images/teacher3.jpg" alt="David Vance" class="teacher-avatar">
+                    </div>
+                    <div class="teacher-details">
+                        <h3>David Vance</h3>
+                        <span class="teacher-role">Especialista en Deep Learning</span>
+                        <span class="teacher-experience">Ex-Ingeniero de IA</span>
+                        <div class="teacher-expanded-content">
+                            <p class="teacher-bio">Especializado en entrenamiento de modelos de lenguaje (LLMs),
+                                arquitecturas Transformer, Fine-Tuning avanzado y despliegue de agentes inteligentes
+                                autónomos en producción.</p>
+                            <div class="teacher-skills">
+                                <span>Transformers</span>
+                                <span>LLMs</span>
+                                <span>LangChain</span>
+                                <span>Deep Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="teacher-card profe-card">
+                    <button class="close-teacher-btn" aria-label="Cerrar">&times;</button>
+                    <div class="teacher-avatar-wrapper">
+                        <img src="images/teacher4.jpg" alt="Sarah Lee" class="teacher-avatar">
+                    </div>
+                    <div class="teacher-details">
+                        <h3>Sarah Lee</h3>
+                        <span class="teacher-role">Arquitecta de Big Data</span>
+                        <span class="teacher-experience">Consultora Cloud & Data</span>
+                        <div class="teacher-expanded-content">
+                            <p class="teacher-bio">Experta en infraestructuras de datos masivos en streaming y batch,
+                                pipelines ETL distribuidos con Apache Spark y orquestación en la nube para análisis a
+                                gran escala.</p>
+                            <div class="teacher-skills">
+                                <span>Apache Spark</span>
+                                <span>Kafka</span>
+                                <span>Data Lake</span>
+                                <span>Cloud Architecture</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Opiniones -->
+        <section class="opiniones-section" id="opiniones-section">
+            <div class="opiniones-header">
+                <h2>Opiniones de nuestros alumnos</h2>
+                <p>Descubre lo que opinan quienes ya han transformado su carrera profesional con nosotros.</p>
+            </div>
+
+            <div class="carousel-container" id="opiniones-carousel">
+                <button class="carousel-nav-btn prev-btn" id="carousel-prev" aria-label="Opinión anterior">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+
+                <div class="carousel-track-wrapper">
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Card 1 -->
+                        <article class="opinion-card" data-index="0">
+                            <div class="opinion-stars" aria-label="5 de 5 estrellas">
+                                ★★★★★
+                            </div>
+                            <p class="opinion-quote">
+                                "El curso de Python superó todas mis expectativas. En menos de 4 meses pasé de no saber escribir un bucle a desarrollar APIs completas con FastAPI y microservicios."
+                            </p>
+                            <div class="opinion-author">
+                                <img src="images/student1.jpg" alt="Lucía Gómez" class="author-avatar">
+                                <div class="author-info">
+                                    <h4 class="author-name">Lucía Gómez</h4>
+                                    <span class="author-course">Alumna de Python & Backend</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 2 -->
+                        <article class="opinion-card" data-index="1">
+                            <div class="opinion-stars" aria-label="5 de 5 estrellas">
+                                ★★★★★
+                            </div>
+                            <p class="opinion-quote">
+                                "El Máster en IA me permitió dar el salto profesional a Machine Learning Engineer en una empresa tecnológica internacional. Las tutorías personalizadas marcan la diferencia."
+                            </p>
+                            <div class="opinion-author">
+                                <img src="images/student2.jpg" alt="Mateo Chen" class="author-avatar">
+                                <div class="author-info">
+                                    <h4 class="author-name">Mateo Chen</h4>
+                                    <span class="author-course">Graduado en Máster en IA</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 3 -->
+                        <article class="opinion-card" data-index="2">
+                            <div class="opinion-stars" aria-label="5 de 5 estrellas">
+                                ★★★★★
+                            </div>
+                            <p class="opinion-quote">
+                                "La metodología es 100% práctica. Aprendes trabajando con datasets masivos y clústeres reales en la nube. Superé mis entrevistas técnicas con total seguridad."
+                            </p>
+                            <div class="opinion-author">
+                                <img src="images/student3.jpg" alt="Valeria Silva" class="author-avatar">
+                                <div class="author-info">
+                                    <h4 class="author-name">Valeria Silva</h4>
+                                    <span class="author-course">Alumna de Big Data & Spark</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 4 -->
+                        <article class="opinion-card" data-index="3">
+                            <div class="opinion-stars" aria-label="5 de 5 estrellas">
+                                ★★★★★
+                            </div>
+                            <p class="opinion-quote">
+                                "Venía de otro sector sin relación técnica. La comunidad de compañeros y la cercanía de los docentes hicieron el aprendizaje ameno, motivador y transformador."
+                            </p>
+                            <div class="opinion-author">
+                                <img src="images/student4.jpg" alt="Adrián Ramos" class="author-avatar">
+                                <div class="author-info">
+                                    <h4 class="author-name">Adrián Ramos</h4>
+                                    <span class="author-course">Alumno de Curso de IA</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <button class="carousel-nav-btn next-btn" id="carousel-next" aria-label="Opinión siguiente">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Dots indicator -->
+            <div class="carousel-dots" id="carousel-dots">
+                <button class="dot active" data-index="0" aria-label="Ver opinión 1"></button>
+                <button class="dot" data-index="1" aria-label="Ver opinión 2"></button>
+                <button class="dot" data-index="2" aria-label="Ver opinión 3"></button>
+                <button class="dot" data-index="3" aria-label="Ver opinión 4"></button>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq-section" id="faq-section">
+            <div class="faq-header">
+                <h2>Preguntas frecuentes</h2>
+                <p>Aquí encontrarás las respuestas a las preguntas más comunes sobre nuestros cursos.</p>
+            </div>
+
+            <div class="faq-container" id="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Necesito experiencia previa en programación para comenzar?</span>
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>No es necesario. Cursos como <strong>Curso Python</strong> o <strong>Curso de IA</strong> inician desde los fundamentos esenciales paso a paso. Para los programas avanzados como los <strong>Másteres</strong>, recomendamos nociones básicas de lógica o programación, aunque incluimos un módulo introductorio de nivelación sin coste extra.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Las clases son en directo o puedo estudiar a mi propio ritmo?</span>
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Dispones de una metodología flexible: lecciones prácticas grabadas en alta resolución disponibles 24/7 para avanzar a tu propio compás, combinadas con sesiones en vivo semanales de resolución de dudas, workshops de código y tutorías individuales con los profesores.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Qué titulación o certificado obtengo al finalizar el curso?</span>
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Al superar las prácticas y el proyecto final tutorizado, recibirás un certificado digital profesional con código de verificación criptográfica e insignia digital para compartir en LinkedIn, currículum vitae y portafolios técnicos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Hay bolsa de empleo o asesoramiento profesional para inserción laboral?</span>
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Sí. Ofrecemos acceso a nuestra bolsa de talento con empresas colaboradoras del sector IT, revisión personalizada de CV y GitHub, y simulaciones de entrevistas técnicas (live coding y arquitectura de software).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Cuáles son los métodos de pago y facilidades de financiación?</span>
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Admitimos tarjetas de crédito/débito y transferencia bancaria. Además, ofrecemos planes de financiación en hasta 12 cuotas mensuales sin intereses, y descuentos especiales por pago único anticipado.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <p>© 2026 Programa Programando. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Contenedor Espacial (Background GSAP) -->
+    <div id="space-container" aria-hidden="true"></div>
+</body>
+
+</html>

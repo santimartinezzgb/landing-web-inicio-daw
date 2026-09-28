@@ -1,0 +1,12 @@
+{
+  "name": "landing-primera-practica",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "gsap": "^3.15.0"
+  }
+}
