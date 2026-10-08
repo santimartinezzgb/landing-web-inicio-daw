@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "bash scripts/start-servers.sh"
   },
   "dependencies": {
     "express": "^5.2.1",

@@ -1,0 +1,10 @@
+# Dependencias
+node_modules/
+vendor/
+
+# Entorno y credenciales
+.env
+
+# Logs y temporales
+*.log
+.DS_Store

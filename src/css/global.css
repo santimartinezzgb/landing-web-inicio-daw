@@ -1,0 +1,231 @@
+/* ==========================================================================
+   Apple Liquid Glass Design System
+   ========================================================================== */
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    background-color: #ffffff;
+    overscroll-behavior-y: none;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    position: relative;
+    background-color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", system-ui, sans-serif;
+    color: #1d1d1f;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+    overscroll-behavior-y: none;
+}
+
+h1,
+h2,
+h3,
+.nav-menu a,
+.btn-return,
+#btn-submit,
+.target {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Space Grotesk", sans-serif;
+    letter-spacing: -0.02em;
+}
+
+#space-container {
+    display: none;
+}
+
+/* Loader Styles */
+#loader-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.loader-content {
+    width: 300px;
+    max-width: 80%;
+    text-align: center;
+}
+
+.percent {
+    color: #0284c7;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.bar-container {
+    width: 100%;
+    height: 4px;
+    background: rgba(0, 0, 0, 0.06);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.bar {
+    width: 0%;
+    height: 100%;
+    background: #0ea5e9;
+    border-radius: 4px;
+}
+
+/* ==========================================================================
+   Sección de Contacto (Apple Liquid Glass Layout)
+   ========================================================================== */
+.contact-section {
+    width: 100%;
+    padding-left: clamp(1rem, 6vw, 10%);
+    padding-right: clamp(1rem, 6vw, 10%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    position: relative;
+    z-index: 1;
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.contact-header {
+    text-align: center;
+    max-width: 700px;
+}
+
+.contact-header h2 {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    color: #1d1d1f;
+    margin-bottom: 0.75rem;
+    cursor: default;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+}
+
+.contact-header p {
+    color: #6e6e73;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    cursor: default;
+}
+
+.contact-layout {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 3.5rem;
+    width: 100%;
+    max-width: 1050px;
+}
+
+.contact-layout .cylinder-wrapper {
+    flex: 1;
+    max-width: 420px;
+}
+
+.contact-info-card {
+    flex: 1;
+    max-width: 540px;
+    background: rgba(255, 255, 255, 0.68);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    border-radius: 20px;
+    padding: 2.25rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.75rem;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.9), 0 2px 8px rgba(0, 0, 0, 0.03);
+    transition: border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-info-card:hover {
+    border-color: rgba(14, 165, 233, 0.35);
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 1), 0 6px 16px rgba(0, 0, 0, 0.05);
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.contact-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 1.15rem;
+}
+
+.contact-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 12px;
+    background: rgba(14, 165, 233, 0.08);
+    border: 1px solid rgba(14, 165, 233, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0284c7;
+    transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.contact-detail-item:hover .contact-icon {
+    transform: scale(1.05);
+    background: #0ea5e9;
+    color: #ffffff;
+    border-color: #0ea5e9;
+}
+
+.contact-text h4 {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #86868b;
+    margin-bottom: 0.2rem;
+    font-weight: 600;
+}
+
+.contact-text p {
+    font-size: 0.98rem;
+    color: #1d1d1f;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.contact-map-wrapper {
+    width: 100%;
+    height: 220px;
+    min-height: 200px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    background: #f5f5f7;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.contact-map-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    filter: contrast(1.01);
+}
+
