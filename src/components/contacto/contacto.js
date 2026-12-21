@@ -1,7 +1,4 @@
 
-// ==========================================================================
-// Módulo: Formulario de Contacto 3D y Conexión Backend
-// ==========================================================================
 function initContactForm() {
     const contactForm = document.getElementById("contact-form");
     const cylinderWrapper = document.getElementById("cylinder-wrapper");
@@ -53,7 +50,6 @@ function initContactForm() {
                 if (response.ok && data.success) {
                     console.log("Solicitud guardada en MongoDB Atlas:", data);
 
-                    // Giro 3D hacia la cara de éxito
                     cylinderWrapper.classList.add("flipped");
 
                     clearTimeout(autoReturnTimeout);
@@ -62,11 +58,11 @@ function initContactForm() {
                         contactForm.reset();
                     }, timeout);
                 } else {
-                    alert("⚠️ " + (data.message || "No se pudo procesar la solicitud. Inténtalo de nuevo."));
+                    alert(data.message || "No se pudo procesar la solicitud. Inténtalo de nuevo.");
                 }
             } catch (err) {
                 console.error("Error de conexión al enviar el formulario:", err);
-                alert("⚠️ Error de conexión con el servidor. Verifica que los servicios estén activos.");
+                alert("Error de conexión con el servidor. Verifica que los servicios estén activos.");
             } finally {
                 if (btnSubmit) {
                     btnSubmit.disabled = false;

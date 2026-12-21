@@ -1,7 +1,4 @@
 
-// ==========================================================================
-// Módulo: Tarjetas Interactivas de Docentes (Expansión FLIP)
-// ==========================================================================
 function initTeachers() {
     const teachersContainer = document.getElementById("teachers-container");
     const teacherCards = document.querySelectorAll(".teacher-card");

@@ -1,10 +1,3 @@
-/**
- * Programa Programando - Frontend Script Principal Modular
- */
-
-// ==========================================================================
-// Carga Dinámica de Componentes HTML, CSS y JS
-// ==========================================================================
 async function loadComponents() {
     const placeholders = Array.from(document.querySelectorAll("[data-include]"));
     
@@ -18,7 +11,6 @@ async function loadComponents() {
                     placeholder.outerHTML = html;
                     
                     if (filePath.includes("components/")) {
-                        // 1. Cargar CSS dinámicamente
                         const cssPath = filePath.replace(".html", ".css");
                         if (!document.querySelector(`link[href="${cssPath}"]`)) {
                             await new Promise((resolve) => {
@@ -31,9 +23,7 @@ async function loadComponents() {
                             });
                         }
 
-                        // 2. Cargar JS dinámicamente
                         const jsPath = filePath.replace(".html", ".js");
-                        // Verificar si existe un JS asociado
                         const jsCheck = await fetch(jsPath, { method: 'HEAD' });
                         if (jsCheck.ok && !document.querySelector(`script[src="${jsPath}"]`)) {
                             await new Promise((resolve) => {
@@ -56,13 +46,9 @@ async function loadComponents() {
     );
 }
 
-// ==========================================================================
-// Inicialización Principal
-// ==========================================================================
 document.addEventListener("DOMContentLoaded", async () => {
     await loadComponents();
-    
-    // Ejecutar inicializadores después de cargar todo para evitar flash (FOUC)
+
     if (typeof initLoader === "function") initLoader();
     if (typeof initNavigation === "function") initNavigation();
     if (typeof initBackgroundParticles === "function") initBackgroundParticles();

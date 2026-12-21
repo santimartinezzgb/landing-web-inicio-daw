@@ -1,7 +1,4 @@
 
-// ==========================================================================
-// Módulo: Carrusel Interactivo de Opiniones
-// ==========================================================================
 function initOpinionesCarousel() {
     const opinionCards = document.querySelectorAll(".opinion-card");
     const prevBtn = document.getElementById("carousel-prev");

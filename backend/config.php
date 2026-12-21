@@ -1,8 +1,5 @@
 <?php
 
-/**
- * Carga de variables de entorno desde el archivo .env
- */
 function loadEnv($path = __DIR__ . '/../.env') {
     if (!file_exists($path)) {
         return;
@@ -11,17 +8,14 @@ function loadEnv($path = __DIR__ . '/../.env') {
     $lines = file($path, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
     foreach ($lines as $line) {
         $line = trim($line);
-        // Omitir comentarios
         if (empty($line) || str_starts_with($line, '#')) {
             continue;
         }
 
-        // Separar clave y valor
         $parts = explode('=', $line, 2);
         if (count($parts) === 2) {
             $key = trim($parts[0]);
             $val = trim($parts[1]);
-            // Quitar comillas si las tuviese
             $val = trim($val, "\"'");
 
             if (!empty($key)) {
@@ -33,7 +27,6 @@ function loadEnv($path = __DIR__ . '/../.env') {
     }
 }
 
-// Cargar variables de entorno
 loadEnv();
 
 return [

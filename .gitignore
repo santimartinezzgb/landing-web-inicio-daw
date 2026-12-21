@@ -2,6 +2,9 @@
 node_modules/
 vendor/
 
+# Builds de Electron
+dist/
+
 # Entorno y credenciales
 .env
 

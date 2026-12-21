@@ -1,6 +1,5 @@
 <?php
 
-// Cabeceras HTTP
 header('Content-Type: application/json; charset=utf-8');
 header('Access-Control-Allow-Origin: *');
 header('Access-Control-Allow-Methods: POST, OPTIONS');
@@ -8,13 +7,11 @@ header('Access-Control-Allow-Headers: Content-Type');
 
 $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
 
-// Manejar preflight CORS
 if ($method === 'OPTIONS') {
     http_response_code(200);
     exit;
 }
 
-// Validar que el método sea POST
 if ($method !== 'POST') {
     http_response_code(405);
     echo json_encode([
@@ -29,7 +26,6 @@ require_once __DIR__ . '/db.php';
 use MongoDB\BSON\UTCDateTime;
 
 try {
-    // 1. Obtener datos (JSON o form-data / x-www-form-urlencoded)
     $inputRaw = file_get_contents('php://input');
     $data = json_decode($inputRaw, true);
 
@@ -41,7 +37,6 @@ try {
     $email   = isset($data['email']) ? trim((string)$data['email']) : '';
     $mensaje = isset($data['mensaje']) ? trim((string)$data['mensaje']) : '';
 
-    // 2. Validaciones básicas
     $errores = [];
 
     if (empty($nombre)) {
@@ -72,7 +67,6 @@ try {
         exit;
     }
 
-    // 3. Preparar documento para MongoDB
     $coleccion = getMongoCollection();
 
     $documento = [
@@ -84,7 +78,6 @@ try {
         'ip'        => $_SERVER['REMOTE_ADDR'] ?? '127.0.0.1'
     ];
 
-    // 4. Insertar documento
     $resultado = $coleccion->insertOne($documento);
 
     if ($resultado->getInsertedCount() === 1) {

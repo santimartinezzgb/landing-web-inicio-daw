@@ -5,12 +5,6 @@ $config = require __DIR__ . '/config.php';
 
 use MongoDB\Client;
 
-/**
- * Retorna la colección de MongoDB configurada
- * 
- * @return MongoDB\Collection
- * @throws Exception
- */
 function getMongoCollection() {
     global $config;
 

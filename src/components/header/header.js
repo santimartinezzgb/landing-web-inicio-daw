@@ -1,7 +1,4 @@
 
-// ==========================================================================
-// Módulo: Cabecera Sticky y Menú Hamburguesa
-// ==========================================================================
 function initNavigation() {
     const header = document.querySelector("header");
     const navBar = document.getElementById("header-nav-bar") || header;
@@ -36,9 +33,6 @@ function initNavigation() {
     }
 }
 
-// ==========================================================================
-// Módulo: Fondo Espacial con Partículas GSAP
-// ==========================================================================
 function initBackgroundParticles() {
     if (typeof gsap === "undefined") return;
 
@@ -96,18 +90,13 @@ function initBackgroundParticles() {
         resizeTimeout = setTimeout(createParticles, 250);
     });
 }
-// ==========================================================================
-// Módulo: Lluvia de Código Horizontal (Canvas HTML5 con requestAnimationFrame)
-// ==========================================================================
 function initCodeRain() {
     const canvases = document.querySelectorAll(".code-rain-canvas, .section-code-canvas");
     if (!canvases || canvases.length === 0) return;
 
-    // Fragmentos de código amplios y realistas en HTML, CSS, JS/TS, Python, SQL y DevOps
     const CODE_SNIPPETS = [
-        // JavaScript / TypeScript / React / Node
         "const [courses, setCourses] = useState<Course[]>([]);",
-        "export default async function handler(req: NextApiRequest, res: NextApiResponse) {",
+        "export default async function handler(req, res) {",
         "await Promise.all(tasks.map(t => worker.execute(t)));",
         "const token = jwt.sign({ id: user.id }, SECRET, { expiresIn: '7d' });",
         "import { useEffect, useMemo, useCallback } from 'react';",
@@ -116,44 +105,34 @@ function initCodeRain() {
         "const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };",
         "export const routes = createBrowserRouter([{ path: '/', element: <App /> }]);",
         "document.addEventListener('DOMContentLoaded', () => initApp());",
-        
-        // Python / AI / Machine Learning
         "def train_model(X_train, y_train, epochs=50, lr=0.001):",
         "model = tf.keras.models.Sequential([Dense(128, activation='relu')])",
-        "embeddings = genai.embed_content(model='text-embedding-004', content=prompt)",
         "optimizer = torch.optim.AdamW(model.parameters(), lr=3e-4, weight_decay=0.01)",
         "df['sentiment'] = df['review'].apply(lambda x: analyze_sentiment(x))",
         "@app.route('/predict', methods=['POST']) def predict(): return jsonify(res)",
         "accuracy = (predictions == labels).sum().item() / len(labels)",
         "from sklearn.model_selection import train_test_split",
-        
-        // HTML / CSS / Modern Web
         "<header class='main-header' id='main-header'>",
-        "backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px);",
+        "backdrop-filter: blur(20px) saturate(180%);",
         "display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));",
-        ":root { --brand-cyan: #38bdf8; --neon-accent: #a855f7; --bg-glass: rgba(15,23,42,0.85); }",
+        ":root { --brand-cyan: #38bdf8; --neon-accent: #a855f7; }",
         "@keyframes streamFlow { from { transform: translateX(0); } to { transform: translateX(-50%); } }",
         "<canvas class='section-code-canvas'></canvas>",
         "box-shadow: 0 20px 40px -15px rgba(2, 132, 199, 0.35);",
-        
-        // SQL / Cloud / DevOps
         "SELECT id, title, instructor, rating FROM courses WHERE active = true ORDER BY rating DESC;",
         "await prisma.course.findMany({ include: { modules: true, reviews: true } });",
         "docker build -t app:v1 . && docker run -p 3000:3000 --env-file .env",
-        "git commit -m 'feat: infinite horizontal code rain stream canvas loop'",
-        "gcloud run deploy api-service --image gcr.io/proj/api:latest --platform managed",
         "res.status(200).json({ success: true, timestamp: Date.now() });"
     ];
 
-    // Colores de sintaxis atenuados con opacidad controlada (0.16 a 0.24) para garantizar legibilidad
     const SYNTAX_COLORS = [
-        "rgba(56, 189, 248, 0.22)",  // Cyan
-        "rgba(52, 211, 153, 0.20)",  // Verde esmeralda
-        "rgba(168, 85, 247, 0.20)",  // Púrpura neón
-        "rgba(96, 165, 250, 0.22)",  // Azul cielo
-        "rgba(251, 191, 36, 0.18)",  // Ámbar
-        "rgba(244, 114, 182, 0.19)", // Rosa
-        "rgba(203, 213, 225, 0.18)"  // Slate
+        "rgba(56, 189, 248, 0.22)",
+        "rgba(52, 211, 153, 0.20)",
+        "rgba(168, 85, 247, 0.20)",
+        "rgba(96, 165, 250, 0.22)",
+        "rgba(251, 191, 36, 0.18)",
+        "rgba(244, 114, 182, 0.19)",
+        "rgba(203, 213, 225, 0.18)"
     ];
 
     const SEPARATORS = ["   //   ", "   /* · */   ", "   ;   ", "   -->   "];

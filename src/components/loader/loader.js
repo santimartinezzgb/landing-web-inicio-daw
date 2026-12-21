@@ -1,7 +1,4 @@
 
-// ==========================================================================
-// Módulo: Pantalla de Carga (Loader)
-// ==========================================================================
 function initLoader() {
     if (typeof gsap === "undefined" || typeof TextPlugin === "undefined") return;
 

@@ -1,7 +1,4 @@
 
-// ==========================================================================
-// Módulo: Acordeón de Preguntas Frecuentes (FAQ)
-// ==========================================================================
 function initFaqAccordion() {
     const faqItems = document.querySelectorAll(".faq-item");
 
@@ -12,7 +9,6 @@ function initFaqAccordion() {
         questionBtn.addEventListener("click", () => {
             const isOpen = item.classList.contains("active");
 
-            // Cerrar otros ítems para mantener efecto acordeón pulcro
             faqItems.forEach(otherItem => {
                 if (otherItem !== item) {
                     otherItem.classList.remove("active");
