@@ -1,0 +1,95 @@
+<!-- Opiniones de Alumnos (Carrusel) -->
+<section class="opiniones-section" id="opiniones-section">
+    <div class="opiniones-header">
+        <h2>Opiniones de nuestros alumnos</h2>
+        <p>Descubre lo que opinan quienes ya han transformado su carrera profesional con nosotros.</p>
+    </div>
+
+    <div class="carousel-container" id="opiniones-carousel">
+        <button class="carousel-nav-btn prev-btn" id="carousel-prev" aria-label="Opinión anterior">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+
+        <div class="carousel-track-wrapper">
+            <div class="carousel-track" id="carousel-track">
+                <!-- Card 1 -->
+                <article class="opinion-card" data-index="0">
+                    <div class="opinion-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <p class="opinion-quote">
+                        "El curso de Python superó todas mis expectativas. En menos de 4 meses pasé de no saber escribir un bucle a desarrollar APIs completas con FastAPI y microservicios."
+                    </p>
+                    <div class="opinion-author">
+                        <img src="images/student1.jpg" alt="Lucía Gómez" class="author-avatar">
+                        <div class="author-info">
+                            <h4 class="author-name">Lucía Gómez</h4>
+                            <span class="author-course">Alumna de Python & Backend</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="opinion-card" data-index="1">
+                    <div class="opinion-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <p class="opinion-quote">
+                        "El Máster en IA me permitió dar el salto profesional a Machine Learning Engineer en una empresa tecnológica internacional. Las tutorías personalizadas marcan la diferencia."
+                    </p>
+                    <div class="opinion-author">
+                        <img src="images/student2.jpg" alt="Mateo Chen" class="author-avatar">
+                        <div class="author-info">
+                            <h4 class="author-name">Mateo Chen</h4>
+                            <span class="author-course">Graduado en Máster en IA</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="opinion-card" data-index="2">
+                    <div class="opinion-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <p class="opinion-quote">
+                        "La metodología es 100% práctica. Aprendes trabajando con datasets masivos y clústeres reales en la nube. Superé mis entrevistas técnicas con total seguridad."
+                    </p>
+                    <div class="opinion-author">
+                        <img src="images/student3.jpg" alt="Valeria Silva" class="author-avatar">
+                        <div class="author-info">
+                            <h4 class="author-name">Valeria Silva</h4>
+                            <span class="author-course">Alumna de Big Data & Spark</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="opinion-card" data-index="3">
+                    <div class="opinion-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <p class="opinion-quote">
+                        "Venía de otro sector sin relación técnica. La comunidad de compañeros y la cercanía de los docentes hicieron el aprendizaje ameno, motivador y transformador."
+                    </p>
+                    <div class="opinion-author">
+                        <img src="images/student4.jpg" alt="Adrián Ramos" class="author-avatar">
+                        <div class="author-info">
+                            <h4 class="author-name">Adrián Ramos</h4>
+                            <span class="author-course">Alumno de Curso de IA</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <button class="carousel-nav-btn next-btn" id="carousel-next" aria-label="Opinión siguiente">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Dots indicator -->
+    <div class="carousel-dots" id="carousel-dots">
+        <button class="dot active" data-index="0" aria-label="Ver opinión 1"></button>
+        <button class="dot" data-index="1" aria-label="Ver opinión 2"></button>
+        <button class="dot" data-index="2" aria-label="Ver opinión 3"></button>
+        <button class="dot" data-index="3" aria-label="Ver opinión 4"></button>
+    </div>
+</section>

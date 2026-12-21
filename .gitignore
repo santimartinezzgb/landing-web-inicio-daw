@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+vendor/
+
+# Builds de Electron
+dist/
+
+# Entorno y credenciales
+.env
+
+# Logs y temporales
+*.log
+.DS_Store

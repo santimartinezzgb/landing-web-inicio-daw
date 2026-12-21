@@ -2,11 +2,38 @@
   "name": "landing-primera-practica",
   "version": "1.0.0",
   "type": "module",
+  "main": "electron/main.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "bash scripts/start-servers.sh",
+    "electron:dev": "electron .",
+    "electron:build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.aulaestudio.landing-primera-practica",
+    "productName": "Landing Primera Practica",
+    "files": [
+      "electron/**/*",
+      "src/**/*",
+      "backend/**/*",
+      "vendor/**/*",
+      "server.js",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "backend/**/*",
+      "vendor/**/*"
+    ],
+    "linux": {
+      "target": ["AppImage"]
+    }
   },
   "dependencies": {
     "express": "^5.2.1",
     "gsap": "^3.15.0"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
   }
 }

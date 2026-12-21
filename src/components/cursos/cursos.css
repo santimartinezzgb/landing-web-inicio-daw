@@ -1,0 +1,207 @@
+.cylinder-wrapper {
+    width: 100%;
+    max-width: 385px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.85s cubic-bezier(0.65, 0, 0.35, 1);
+    perspective: 1200px;
+}
+
+.cylinder-wrapper.flipped {
+    transform: rotateX(180deg);
+}
+
+.cylinder-face {
+    width: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.front-face {
+    transform: rotateX(0deg);
+}
+
+.back-face {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 100%;
+    height: 80%;
+    transform: rotateX(180deg);
+}
+
+.form-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(24px) saturate(190%);
+    -webkit-backdrop-filter: blur(24px) saturate(190%);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 18px 18px 0 0;
+    padding: 2.25rem 2rem 2.5rem 2rem;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 1), 0 4px 16px rgba(0, 0, 0, 0.04);
+    width: 100%;
+    max-width: 385px;
+}
+
+.form-card::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: -1px;
+    right: -1px;
+    height: 14px;
+    margin-top: -1px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 14' preserveAspectRatio='none'%3E%3Cpolygon points='0,0 10,14 20,0 30,14 40,0 50,14 60,0 70,14 80,0 90,14 100,0 110,14 120,0 130,14 140,0 150,14 160,0 170,14 180,0 190,14 200,0 210,14 220,0 230,14 240,0 250,14 260,0 270,14 280,0 290,14 300,0 310,14 320,0' fill='rgba(255, 255, 255, 0.78)'/%3E%3Cpolyline points='0,0 10,14 20,0 30,14 40,0 50,14 60,0 70,14 80,0 90,14 100,0 110,14 120,0 130,14 140,0 150,14 160,0 170,14 180,0 190,14 200,0 210,14 220,0 230,14 240,0 250,14 260,0 270,14 280,0 290,14 300,0 310,14 320,0' fill='none' stroke='rgba(0, 0, 0, 0.08)' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.form-card h2 {
+    font-size: 1.35rem;
+    margin-bottom: 1.25rem;
+    color: #1d1d1f;
+    cursor: default;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 500;
+    margin-bottom: 0.35rem;
+    color: #424245;
+    cursor: default;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid rgba(0, 0, 0, 0.09);
+    background-color: rgba(245, 245, 247, 0.75);
+    color: #1d1d1f;
+    border-radius: 9px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02);
+    transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #0ea5e9;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+#btn-submit,
+.btn-return {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: #0ea5e9;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 9px;
+    font-size: 0.98rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4), 0 2px 6px rgba(14, 165, 233, 0.2);
+    transition: background-color 0.25s, transform 0.25s;
+}
+
+#btn-submit:hover,
+.btn-return:hover {
+    background: #0284c7;
+    transform: translateY(-1px);
+}
+
+#btn-submit:active {
+    transform: translateY(0);
+}
+
+/* Success Card */
+.success-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(24px) saturate(190%);
+    -webkit-backdrop-filter: blur(24px) saturate(190%);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 18px 18px 0 0;
+    padding: 2rem 1.75rem;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 1), 0 4px 16px rgba(0, 0, 0, 0.04);
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-card::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: -1px;
+    right: -1px;
+    height: 14px;
+    margin-top: -1px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 14' preserveAspectRatio='none'%3E%3Cpolygon points='0,0 10,14 20,0 30,14 40,0 50,14 60,0 70,14 80,0 90,14 100,0 110,14 120,0 130,14 140,0 150,14 160,0 170,14 180,0 190,14 200,0 210,14 220,0 230,14 240,0 250,14 260,0 270,14 280,0 290,14 300,0 310,14 320,0' fill='rgba(255, 255, 255, 0.85)'/%3E%3Cpolyline points='0,0 10,14 20,0 30,14 40,0 50,14 60,0 70,14 80,0 90,14 100,0 110,14 120,0 130,14 140,0 150,14 160,0 170,14 180,0 190,14 200,0 210,14 220,0 230,14 240,0 250,14 260,0 270,14 280,0 290,14 300,0 310,14 320,0' fill='none' stroke='rgba(0, 0, 0, 0.08)' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.success-icon {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 1.25rem;
+    transition: transform 0.3s ease;
+    user-select: none;
+}
+
+.cylinder-wrapper.flipped .success-icon {
+    animation: successPop 0.55s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.25s both;
+}
+
+@keyframes successPop {
+    0% {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.success-card h2 {
+    color: #0284c7;
+    font-size: 1.45rem;
+    margin-bottom: 0.65rem;
+    cursor: default;
+}
+
+.success-card p {
+    color: #424245;
+    font-size: 0.98rem;
+    margin-bottom: 0;
+    cursor: default;
+    line-height: 1.45;
+}
+
